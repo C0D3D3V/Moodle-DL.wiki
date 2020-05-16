@@ -96,6 +96,8 @@ For the old function only:
 * `sortby` is an entry from `id, timemodified, timestart or timeend`
 * `sortdirection` is an entry from `ASC or DESC`
 
+## Download Discussion Posts 
+
 To finally download all entries of a discussion, the function `mod_forum_get_forum_discussion_posts` is required. This function exists since version 2.7 but will be deprecated in 4.1. The function takes the following [arguments](https://github.com/moodle/moodle/blob/77d1c415025f99f1c36dae67aac7af11b8a34b50/mod/forum/externallib.php#L272):
 
 * `discussionid` is the id of the discussion to be loaded.
