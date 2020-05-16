@@ -1,4 +1,4 @@
-Forums are part of the course content. 
+## Forums are part of the course content. 
 
 An example module which returns `core_course_get_contents`:
 
@@ -23,6 +23,8 @@ An example module which returns `core_course_get_contents`:
 ```
 
 The module indicates where the forum is located in the course, nothing more can be derived from it. 
+
+## Load a list of all forums
 
 With the help of `mod_forum_get_forums_by_courses` all forum-id's of all courses can be loaded. It exists since Version 2.5. The function takes the following [arguments](https://github.com/moodle/moodle/blob/77d1c415025f99f1c36dae67aac7af11b8a34b50/mod/forum/externallib.php#L41):
 
@@ -77,6 +79,7 @@ Important attributes:
 * `cmid` is the module id that was returned by `core_course_get_contents`
 * `name` is the name of the forum
 
+## Load a list of all discussions of a forum
 
 To get a list of discussions in the forum there are two functions. `mod_forum_get_forum_discussions_paginated` is used from version 2.8 to 3.7 and is the deprecated version of `mod_forum_get_forum_discussions`. Both functions work identically. The function takes the following [arguments](https://github.com/moodle/moodle/blob/77d1c415025f99f1c36dae67aac7af11b8a34b50/mod/forum/externallib.php#L760):
 
