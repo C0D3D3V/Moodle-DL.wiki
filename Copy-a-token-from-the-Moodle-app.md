@@ -25,7 +25,7 @@ If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (fo
 }
 ```
 
-Replace the `moodle_domain` with the domain of your moodle server and `/m/` with the installation path of the moodle (often just `/`).
+Replace the `moodle_domain` with the domain of your moodle server and the `moodle_path` with the installation path of the moodle (often it is just `/`).
 
 
 Now you are ready to go! You can start the downloader in the folder where you created the config file.
