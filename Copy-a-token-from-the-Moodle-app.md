@@ -3,7 +3,7 @@ If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (fo
 * First you need to have Google Chrome or [Chromium](https://chromium.woolyss.com/download/de/) installed.
 * Open your Chrome browser and visit https://mobileapp.moodledemo.net/
 * Login to your moodle account like you did on your phone
-* [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+C]
+* [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+I]
 * Go into the Network tab and reload the page with [Ctr+R]
 * Wait till the website is loaded and then scroll down the list of requests till you see requests starting with "`server.php?`" link in this image: 
 
