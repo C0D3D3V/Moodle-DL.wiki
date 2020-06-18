@@ -1,0 +1,35 @@
+If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (for Andorid or IOS) works, but none of the automatic and manual methods work to get a token, there is only one way to get a token directly from the Moodle app!
+
+* First you need to have Google Chrome or [Chromium](https://chromium.woolyss.com/download/de/) installed.
+* Open your Chrome browser and visit https://mobileapp.moodledemo.net/
+* Login to your moodle account like you did on your phone
+* [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+C]
+* Go into the Network tab and reload the page with [Ctr+R]
+* Wait till the website is loaded and then scroll down the list of requests till you see requests starting with "`server.php?`" link in this image: 
+
+![Screenshot_20200618_112144](https://user-images.githubusercontent.com/14315968/85003145-1ff9f480-b156-11ea-8362-f5ca6c29b63f.png)
+
+* Select one of these requests that starts with "`server.php?`". On the right side of the window you will now see a lot of information about the request.
+* Select the `Headers` tab and scroll down till you reach the `Form Data` section.
+* There you see the data that was send from the app to the server, one of the data is the `wstoken`, this is the token we need:
+
+![Screenshot_20200618_112714](https://user-images.githubusercontent.com/14315968/85003622-bfb78280-b156-11ea-9528-cc00e803ed7c.png)
+
+* Finally copy the `wstoken` and create a `config.json` file in a folder where you want to download the moodle files. In the `config.json` file paste the following:
+
+```
+{
+    "token": "06eab0your_copied_token36a492",
+    "moodle_domain": "moodle.ruhr-uni-bochum.de",
+    "moodle_path": "/m/"
+}
+```
+
+Replace the `moodle_domain` with the domain of your moodle server and `/m/` with the installation path of the moodle (often just `/`).
+
+
+Now you are ready to go! You can start the downloader in the folder where you created the config file.
+ 
+
+
+
