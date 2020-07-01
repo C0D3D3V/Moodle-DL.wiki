@@ -40,3 +40,5 @@ This means we have to search for the method 'get_course_contents' in the file 'c
 ### Testing the API functions
 The [Moodle web app (Working in Chromium)](https://mobileapp.moodledemo.net/) can be used to test the API functions. You can also quickly find out how it uses the functions.
 
+Each request can be resent [by copying the request to the webconsole as described here](https://stackoverflow.com/questions/28775123/edit-and-replay-xhr-chrome-firefox-etc#50610235), then customizing it as desired and resending it.
+
