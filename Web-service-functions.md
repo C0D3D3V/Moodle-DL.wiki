@@ -44,3 +44,12 @@ Each request can be resent [by copying the request to the webconsole as describe
 
 Note that you must first disable `CORS for content scripts`, for that install and activate [this extension](https://chrome.google.com/webstore/detail/allow-cors-access-control/lhobafahddgcelffkeicbaginigeejlf/related). Warning, this is dangerous and you should only do this if you know what the consequences are.
 
+An example fetch may look like this:
+
+    fetch("https://school.moodledemo.net/webservice/rest/server.php?moodlewsrestformat=json&wsfunction=mod_data_get_databases_by_courses", {
+    "headers": {
+        "content-type": "application/x-www-form-urlencoded",
+    },
+    "body": "moodlewssettingfilter=true&moodlewssettingfileurl=true&wsfunction=mod_data_get_databases_by_courses&wstoken=a5f09233fecb324dce64e78fef749d45",
+    "method": "POST"
+    }).then(r => r.json()).then(json => console.log(json));
