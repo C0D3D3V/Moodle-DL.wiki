@@ -8,4 +8,5 @@
 [Moodle-API Documentation](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API)
 
 * [Obtain a Token](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Obtain-a-Token)
+* [Web service functions](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Web-service-functions)
 * [Forums](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API---Forums)
