@@ -42,3 +42,5 @@ The [Moodle web app (Working in Chromium)](https://mobileapp.moodledemo.net/) ca
 
 Each request can be resent [by copying the request to the webconsole as described here](https://stackoverflow.com/questions/28775123/edit-and-replay-xhr-chrome-firefox-etc#50610235), then customizing it as desired and resending it.
 
+Note that you must first go to the `chrome://flags` page and disable `CORS for content scripts` there, [as described here](https://www.chromium.org/Home/chromium-security/extension-content-script-fetches).
+
