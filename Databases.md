@@ -73,4 +73,4 @@ This function returns all entries of a database. As parameter the `databaseid` i
 > [Function](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L257)   
 > [Returns](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L310)  
 
-
+If timeavailable returns False, the database is no longer accessible.
