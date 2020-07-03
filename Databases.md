@@ -5,6 +5,7 @@ To download databases the following functions are of interest:
 | mod_data | mod_data_get_databases_by_courses |	2.9 (2015051100) | Returns a list of database instances in a provided set of courses, if no courses are provided then all the database instances the user has access to will be returned. |
 | mod_data | mod_data_get_entries | 3.3 (2017051500) | Return the complete list of entries of the given database. |
 | mod_data | 	mod_data_get_fields | 3.3 (2017051500) |	Return the list of configured fields for the given database. |
+| mod_data | mod_data_get_data_access_information | 3.3 (2017051500) | Return access information for a given database. |
 
 
 ### mod_data_get_databases_by_courses
