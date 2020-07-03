@@ -127,6 +127,16 @@ The return can look as follows:
         }, ...
     ]
 
+### mod_data_get_fields
+> [Parameters](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L575)   
+> [Function](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L591)   
+> [Returns](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L632)  
+> [Returns Structure](https://github.com/moodle/moodle/blob/6735197cc2ec37f42da45a37abad41af835a2c82/mod/data/classes/external/field_exporter.php#L37)
+
+If you want to know what `content' to `content4' means, you have to call this function once for each database.
+
+
+
 ### mod_data_get_data_access_information
 > [Parameters](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L238)   
 > [Function](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L257)   
