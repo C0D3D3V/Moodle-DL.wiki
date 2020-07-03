@@ -67,3 +67,10 @@ In reality we do not need this request at all to download individual databases.
 This function returns all entries of a database. As parameter the `databaseid` is needed, which is the instance `id`.
 
 
+
+### mod_data_get_data_access_information
+> [Parameters](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L238)   
+> [Function](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L257)   
+> [Returns](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L310)  
+
+
