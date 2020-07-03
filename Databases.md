@@ -57,5 +57,12 @@ Important is the `coursemodule` which corresponds to the `module_id` of a module
 
 In reality we do not need this request at all to download individual databases.
 
+### mod_data_get_entries
+> [Parameters](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L333)   
+> [Function](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L371)   
+> [Returns](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L465)   
+> [Returns Structure](https://github.com/moodle/moodle/blob/6735197cc2ec37f42da45a37abad41af835a2c82/mod/data/classes/external/record_exporter.php#L40) and the [Contents](https://github.com/moodle/moodle/blob/6735197cc2ec37f42da45a37abad41af835a2c82/mod/data/classes/external/content_exporter.php#L40)
+
+This function returns all entries of a database.
 
 
