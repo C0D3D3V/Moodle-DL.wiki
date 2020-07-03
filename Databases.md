@@ -50,6 +50,7 @@ The result is an array called `databases`, which looks like this:
             "defaultsortdir":1,
             "coursemodule":802,
             "introfiles":[ ]
-        
-    }
+        },
+     ....]
+
 
