@@ -67,6 +67,65 @@ In reality we do not need this request at all to download individual databases.
 This function returns all entries of a database. As parameter the `databaseid` is needed, which is the instance `id`.
 `returncontents` must be set to `1` so that the content is also returned.
 
+The return can look as follows:
+
+    "entries": [
+        {
+            "id": 95,
+            "userid": 56,
+            "groupid": 0,
+            "dataid": 7,
+            "timecreated": 1338674986,
+            "timemodified": 1338674986,
+            "approved": true,
+            "canmanageentry": true,
+            "fullname": "Barbara Gardner",
+            "contents": [
+                {
+                    "id": 739,
+                    "fieldid": 39,
+                    "recordid": 95,
+                    "content": "256px-Single_White_Lily.jpg",
+                    "content1": "White lily",
+                    "content2": null,
+                    "content3": null,
+                    "content4": null,
+                    "files": [
+                        {
+                            "filename": "256px-Single_White_Lily.jpg",
+                            "filepath": "/",
+                            "filesize": 9429,
+                            "fileurl": "https://school.moodledemo.net/webservice/pluginfile.php/676/mod_data/content/739/256px-Single_White_Lily.jpg",
+                            "timemodified": 1338674969,
+                            "mimetype": "image/jpeg",
+                            "isexternalfile": false
+                        },
+                        {
+                            "filename": "thumb_256px-Single_White_Lily.jpg",
+                            "filepath": "/",
+                            "filesize": 4268,
+                            "fileurl": "https://school.moodledemo.net/webservice/pluginfile.php/676/mod_data/content/739/thumb_256px-Single_White_Lily.jpg",
+                            "timemodified": 1338674986,
+                            "mimetype": "image/jpeg",
+                            "isexternalfile": false
+                        }
+                    ]
+                },
+                {
+                    "id": 740,
+                    "fieldid": 40,
+                    "recordid": 95,
+                    "content": "I think it's beautiful and it only has one petal :)",
+                    "content1": null,
+                    "content2": null,
+                    "content3": null,
+                    "content4": null,
+                    "files": []
+                }
+            ],
+            "tags": []
+        }, ...
+    ]
 
 ### mod_data_get_data_access_information
 > [Parameters](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L238)   
