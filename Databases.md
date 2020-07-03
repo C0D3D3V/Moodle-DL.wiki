@@ -65,7 +65,7 @@ In reality we do not need this request at all to download individual databases.
 > [Returns Structure](https://github.com/moodle/moodle/blob/6735197cc2ec37f42da45a37abad41af835a2c82/mod/data/classes/external/record_exporter.php#L40) and the [Contents](https://github.com/moodle/moodle/blob/6735197cc2ec37f42da45a37abad41af835a2c82/mod/data/classes/external/content_exporter.php#L40)  (the file structure [as usual](https://github.com/moodle/moodle/blob/1ab9522055ccba912dcf704a09b858035d4e31cf/lib/externallib.php#L1476))
 
 This function returns all entries of a database. As parameter the `databaseid` is needed, which is the instance `id`.
-`returncontents` must be set to `true` so that the content is also returned.
+`returncontents` must be set to `1` so that the content is also returned.
 
 
 ### mod_data_get_data_access_information
