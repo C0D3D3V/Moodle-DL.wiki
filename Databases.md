@@ -2,6 +2,54 @@ To download databases the following functions are of interest:
 
 | Area | Name | Introduced in | Description |
 | --- | --- | --- | --- |
-| mod_data | mod_data_get_databases_by_courses |	2.9 | Returns a list of database instances in a provided set of courses, if no courses are provided then all the database instances the user has access to will be returned. |
-| mod_data | mod_data_get_entries | 3.3 | Return the complete list of entries of the given database. |
-| mod_data | 	mod_data_get_fields | 3.3 |	Return the list of configured fields for the given database. |
+| mod_data | mod_data_get_databases_by_courses |	2.9 (2015051100) | Returns a list of database instances in a provided set of courses, if no courses are provided then all the database instances the user has access to will be returned. |
+| mod_data | mod_data_get_entries | 3.3 (2017051500) | Return the complete list of entries of the given database. |
+| mod_data | 	mod_data_get_fields | 3.3 (2017051500) |	Return the list of configured fields for the given database. |
+
+
+### mod_data_get_databases_by_courses
+> [Parameter](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L54)  
+> [Funktion](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L73)   
+> [Returns](https://github.com/moodle/moodle/blob/8cf4c97217230e74e57e41f24e8afbbc8393eb79/mod/data/classes/external.php#L146)   
+> [Result Structure](https://github.com/moodle/moodle/blob/6735197cc2ec37f42da45a37abad41af835a2c82/mod/data/classes/external/database_summary_exporter.php#L38)
+
+The function returns all databases that a user is allowed to see. If the parameter `courseids` is specified, then filtering is done using the course id's.
+The result is an array called `databases`, which looks like this:
+
+
+
+    "databases":[      
+        {         
+            "id":25,
+            "course":66,
+            "name":"Learner database",
+            "intro":"<p>Give us a few details about yourself so we can build a bank of course participants and get to know each other!</p>",
+            "introformat":1,
+            "comments":false,
+            "timeavailablefrom":0,
+            "timeavailableto":0,
+            "timeviewfrom":0,
+            "timeviewto":0,
+            "requiredentries":0,
+            "requiredentriestoview":0,
+            "maxentries":0,
+            "rssarticles":0,
+            "singletemplate":"<some HTML>",
+            "listtemplate":"<some HTML>",
+            "listtemplateheader":"<table align=\"center\"  class=\"recipelist\">",
+            "listtemplatefooter":"</table>",
+            "addtemplate":"<some HTML>",
+            "rsstemplate":"<p>[[Your nickname]] - [[Main role]]</p>",
+            "rsstitletemplate":"",
+            "csstemplate":"<some CSS>",
+            "jstemplate":"",
+            "asearchtemplate":"<p>Type: [[Type]]</p>",
+            "approval":false,
+            "manageapproved":true,
+            "defaultsort":0,
+            "defaultsortdir":1,
+            "coursemodule":802,
+            "introfiles":[ ]
+        
+    }
+
