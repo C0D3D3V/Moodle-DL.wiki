@@ -53,4 +53,9 @@ The result is an array called `databases`, which looks like this:
         },
      ....]
 
+Important is the `coursemodule` which corresponds to the `module_id` of a module. The `id` corresponds to the `instance` id of a module. `introfiles` can contain some intro files. `name` is identical to the name of the module, only the `intro` text is new. 
+
+In reality we do not need this request at all to download individual databases.
+
+
 
