@@ -30,7 +30,7 @@ If you open the link in your browser, no web page should load, instead an error 
 You have to decode the token, for example with [this tool](https://www.base64decode.org/). Then the decoded should consist of two or three sections, which are divided with `::::`.  The token we need is in the second section.
 
 
-#### The always working method
+### The always working method
 
 You can also [extract a token directly from the Moodle app](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Copy-a-token-from-the-Moodle-app), this works whenever the Moodle app is working.
 
