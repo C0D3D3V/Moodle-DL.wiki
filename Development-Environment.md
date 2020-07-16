@@ -35,9 +35,7 @@ Now you can add the following to the inside of the curly brackets, replace any d
         "--max-line-length=120",
         "--ignore=E203",
         "--ignore=E266",
-        "--ignore=E501",
         "--ignore=W503",
-        "--select = B,C,E,F,W,T4,B9",
         "--max-complexity = 18"
     ],
     "python.formatting.provider": "black",
