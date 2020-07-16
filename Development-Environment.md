@@ -28,6 +28,7 @@ To do so, [open](https://code.visualstudio.com/docs/getstarted/settings#_setting
  
 Now you can add the following to the inside of the curly brackets of the `settings.json`, replace any duplicate entries:
 
+```
     "editor.formatOnSave": true,
     "python.linting.pylintEnabled": false,
     "python.linting.flake8Enabled": true,
@@ -50,7 +51,7 @@ Now you can add the following to the inside of the curly brackets of the `settin
     "editor.rulers": [
         120
     ],
-
+```
 
 You have done it now you can officially work on the project.
 
@@ -64,6 +65,7 @@ You have done it now you can officially work on the project.
 
 2. Open the main.py file in the editor, then press `Ctrl+Shift+D` inside vs-code, in the left widow go to the settings file by pressing the gear wheel or by clicking on "`create a launch.json file`". If you get asked what you want to launch select `python file`. The `launch.json` file should open, replace its content with that:
 
+```
     {
         "version": "0.2.0",
         "configurations": [
@@ -77,6 +79,7 @@ You have done it now you can officially work on the project.
             }
         ]
     }
+```
 
 Replace `C:\\Path\\where\\you\\want\\to\\test\\the\\downloader` with the path where you have your `config.json` file for testing. Then save the file.
 
