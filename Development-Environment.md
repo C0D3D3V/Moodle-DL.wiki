@@ -19,6 +19,8 @@ Then execute the following commands:
 
     pip install --user black
     pip install --user flake8
+    pip install --user flake8-black
+
 
 Finally, we want to adjust the settings.
 To do so, [open](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations) `settings.json` by pressing `Ctrl+Shift+P` and entering `Open Settings (Json)`.
@@ -30,7 +32,8 @@ Now you can add the following to the inside of the curly brackets, replace any d
     "python.linting.flake8Enabled": true,
     "python.linting.lintOnSave": true,
     "python.linting.flake8Args": [
-        "--max-line-length=120"
+        "--max-line-length=120",
+        "--ignore=E203"
     ],
     "python.formatting.provider": "black",
     "python.formatting.blackArgs": [
