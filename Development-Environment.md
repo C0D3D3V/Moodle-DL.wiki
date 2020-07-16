@@ -7,10 +7,7 @@ The complete development of the project takes place in [Visual Studio code](http
 2. Open Visual Studio Code (vs-code), now we want to [install some extensions](https://code.visualstudio.com/docs/editor/extension-gallery) that will help us to develop.
 Press `Ctrl+Shift+X` inside vs-code, then search and install the following extensions:
 - Python
-- Python Docs
 - Visual Studio IntelliCode
-- Python Path
-- MagicPython
 
 It will take a short while but then we are almost ready to start.
 
