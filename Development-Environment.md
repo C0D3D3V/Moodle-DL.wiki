@@ -20,36 +20,6 @@ Then execute the following commands:
      pip install --user flake8-black
 ```
 
-4. Finally, we want to adjust the settings.
-To do so, [open](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations) `settings.json` by pressing `Ctrl+Shift+P` inside vs-code and entering `Open Settings (Json)`. It will open the `settings.json` of vs-code.
- 
-Now you can add the following to the inside of the curly brackets of the `settings.json`, replace any duplicate entries:
-
-```
-    "editor.formatOnSave": true,
-    "python.linting.pylintEnabled": false,
-    "python.linting.flake8Enabled": true,
-    "python.linting.lintOnSave": true,
-    "python.linting.flake8Args": [
-        "--max-line-length=120",
-        "--ignore=E203",
-        "--ignore=E266",
-        "--ignore=W503",
-        "--max-complexity = 18"
-    ],
-    "python.formatting.provider": "black",
-    "python.formatting.blackArgs": [
-        "--line-length",
-        "120",
-        "--target-version",
-        "py38",
-        "--skip-string-normalization"
-    ],
-    "editor.rulers": [
-        120
-    ],
-```
-
 You have done it now you can officially work on the project.
 
 
@@ -60,24 +30,6 @@ You have done it now you can officially work on the project.
 1. First you have to open the project folder, Click on File > Open folder, select the Moodle Downloader 2 project folder.
 
 
-2. Open the main.py file in the editor, then press `Ctrl+Shift+D` inside vs-code, in the left widow go to the settings file by pressing the gear wheel or by clicking on "`create a launch.json file`". If you get asked what you want to launch select `python file`. The `launch.json` file should open, replace its content with that:
-
-```
-    {
-        "version": "0.2.0",
-        "configurations": [
-            {
-                "name": "Moodle Downloader 2",
-                "type": "python",
-                "request": "launch",
-                "program": "${workspaceFolder}\\main.py",
-                "console": "integratedTerminal",
-                "cwd": "C:\\Path\\where\\you\\want\\to\\test\\the\\downloader"
-            }
-        ]
-    }
-```
-
-Replace `C:\\Path\\where\\you\\want\\to\\test\\the\\downloader` with the path where you have your `config.json` file for testing. Then save the file.
+2. In the Moodle Downloader 2 project folder create a new folder called `debugging-moodle`. In this folder you will need to copy your `config.json` and possibly your `moodle_state.db` if you want to work with the database you have already created to avoid re-downloading all files.
 
 3. Then start debugging by pressing [F5], you can then report me any errors.
