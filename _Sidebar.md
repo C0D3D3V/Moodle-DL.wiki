@@ -12,6 +12,7 @@
 * [Version numbers](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Version-numbers)
 * [Forums](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API---Forums)
 * [Databases](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Databases)
+* [Site-informations](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Site-informations)
 
 [Development Environment](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Development-environment)
 
