@@ -99,6 +99,9 @@ Example output:
 
 
 ### mod_assign_get_submission_status
+
+`assignid` and `userid` are necessary parameters!
+
 > [Parameter](https://github.com/moodle/moodle/blob/741d6dde193e86c9e984ef0d5020d91c3f166491/mod/assign/externallib.php#L2312)  
 > [Funktion](https://github.com/moodle/moodle/blob/741d6dde193e86c9e984ef0d5020d91c3f166491/mod/assign/externallib.php#L2333)   
 > [Returns](https://github.com/moodle/moodle/blob/741d6dde193e86c9e984ef0d5020d91c3f166491/mod/assign/externallib.php#L2508)   
