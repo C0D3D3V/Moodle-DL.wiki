@@ -13,6 +13,7 @@
 * [Site-informations](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Site-informations)
 * [List of my courses](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/List-of-my-courses)
 * [Course contents](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Course-contents)
+* [Assignments](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Assignments)
 * [Forums](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API---Forums)
 * [Databases](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Databases)
 * [Session Cookie](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Session-Cookie)
