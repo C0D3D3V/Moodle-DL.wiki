@@ -15,6 +15,7 @@
 * [Course contents](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Course-contents)
 * [Forums](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API---Forums)
 * [Databases](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Databases)
+* [Session Cookie](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Session-Cookie)
 
 [Development Environment](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Development-environment)
 
