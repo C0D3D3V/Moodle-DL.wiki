@@ -266,5 +266,6 @@ Example output:
 ```
 
 
+[**get_submissions**](https://github.com/moodle/moodle/blob/741d6dde193e86c9e984ef0d5020d91c3f166491/mod/assign/externallib.php#L715) would be a great alternative, because all assignments can be loaded at once, this has not been tested successfully yet.
 
 
