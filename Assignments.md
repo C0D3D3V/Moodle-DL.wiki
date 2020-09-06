@@ -4,7 +4,7 @@ To download files from assignments, you must first determine which assignments t
 | Area | Name | Introduced in | Description |
 | --- | --- | --- | --- |
 | mod_assign | mod_assign_get_assignments | 2.4 (2012120300) | Returns the courses and assignments for the users capability |
-| mod_assign | mod_assign_get_submission_status | 3.1 |	Returns information about an assignment submission status for a given user. |
+| mod_assign | mod_assign_get_submission_status | 3.1 (2016052300) |	Returns information about an assignment submission status for a given user. |
 
 
 ### mod_assign_get_assignments
