@@ -27,7 +27,7 @@ Up to version 3.8.1 the downlaoder can automatically copy a token from moodle if
 After you are logged in to your Moodle, visit this website: https://www.yourmoodle.com/admin/tool/mobile/launch.php?service=moodle_mobile_app&passport=12345
 
 If you open the link in your browser, no web page should load, instead an error will occur because your browser tries to redirect you, to a none existing website. You browser tries to open `moodlemobile://token=$apptoken`.  Open the developer console (press [Ctr + Shift + I]) and go to the Network Tab, if there is no error, reload the web page. Take a closer look at the error. `$apptoken` is not quite the token we need. According to the [source code](https://github.com/moodle/moodle/blob/master/admin/tool/mobile/launch.php#L100) the token is base64-encoded and contains the passed `passport` parameter. 
-You have to decode the token, for example with [this tool](https://www.base64decode.org/). Then the decoded should consist of two or three sections, which are divided with `::::`.  The token we need is in the second section.
+You have to decode the token, for example with [this tool](https://www.base64decode.org/). Then the decoded should consist of two or three sections, which are divided with `::::`.  The normal `token` is in the second section and `privatetoken` is in the third section.
 
 
 ### The always working method
