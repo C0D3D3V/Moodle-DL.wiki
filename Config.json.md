@@ -7,7 +7,9 @@ A complete `config.json` can look like this:
     "moodle_domain": "moodle.ruhr-uni-bochum.de",
     "moodle_path": "/m/",
     "download_course_ids": [
-        25685
+        25685,
+        27288,
+        23569
     ],
     "options_of_courses": {
         "27288": {
