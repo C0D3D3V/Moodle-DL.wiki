@@ -1,4 +1,5 @@
 
-* [Copy a token from the Moodle app](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Copy-a-token-from-the-Moodle-app)
 
+* [Config.json](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Config.json)
 * [Download (external) linked files](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Download-(external)-linked-files)
+* [Copy a token from the Moodle app](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Copy-a-token-from-the-Moodle-app)
