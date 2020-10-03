@@ -43,9 +43,9 @@ A complete `config.json` can look like this:
     },
     "download_submissions": true,
     "download_descriptions": true,
-    "download_links_in_descriptions": true
+    "download_links_in_descriptions": true,
     "download_linked_files": true,
     "download_databases": true,
-    "restricted_filenames": false,
+    "restricted_filenames": false
 }
 ```
