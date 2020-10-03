@@ -6,7 +6,6 @@ A complete `config.json` can look like this:
     "privatetoken": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
     "moodle_domain": "moodle.ruhr-uni-bochum.de",
     "moodle_path": "/m/",
-    "download_submissions": true,
     "download_course_ids": [
         25685
     ],
@@ -42,6 +41,7 @@ A complete `config.json` can look like this:
             "create_directory_structure": false
         }
     },
+    "download_submissions": true,
     "download_descriptions": true,
     "download_links_in_descriptions": true
     "download_linked_files": true,
