@@ -1,0 +1,51 @@
+A complete `config.json` can look like this:
+
+```
+{
+    "token": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "privatetoken": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "moodle_domain": "moodle.ruhr-uni-bochum.de",
+    "moodle_path": "/m/",
+    "download_submissions": true,
+    "download_course_ids": [
+        25685
+    ],
+    "options_of_courses": {
+        "27288": {
+            "original_name": "Netzsicherheit 2 (141243-SoSe20)",
+            "overwrite_name_with": "NetzSec 2",
+            "create_directory_structure": true
+        },
+        "23569": {
+            "original_name": "Einf\u00fchrung in die Kryptographie (141022-WiSe19/20)",
+            "overwrite_name_with": "EK 2",
+            "create_directory_structure": true
+        },
+        "26528": {
+            "original_name": "Deep Learning (150332-SoSe20)",
+            "overwrite_name_with": "Deep Learning",
+            "create_directory_structure": true
+        },
+        "26505": {
+            "original_name": "Boolesche Funktionen mit Anwendungen in der Kryptographie (150357-SoSe20)",
+            "overwrite_name_with": "BF",
+            "create_directory_structure": true
+        },
+        "26398": {
+            "original_name": "Quantenalgorithmen (150318-SoSe20)",
+            "overwrite_name_with": "Quantenalgorithmen",
+            "create_directory_structure": true
+        },
+        "25685": {
+            "original_name": "Diskrete Mathematik II und Einf\u00fchrung in die theoretische Informatik (150310-SS 2020)",
+            "overwrite_name_with": "Dima 2",
+            "create_directory_structure": false
+        }
+    },
+    "download_descriptions": true,
+    "download_links_in_descriptions": true
+    "download_linked_files": true,
+    "download_databases": true,
+    "restricted_filenames": false,
+}
+```
