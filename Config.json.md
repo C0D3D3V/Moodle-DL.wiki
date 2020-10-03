@@ -1,5 +1,5 @@
 
-**Almost everything in the configuration can be changed, accompanied by a wizard. All you have to do is run `moodle-dl -c` in the same folder as the configuration file.**
+**Almost everything in the configuration can be changed, accompanied by a wizard.<br/>All you have to do is run `moodle-dl -c` in the same folder as the configuration file.**
 
 A complete `config.json` can look like this:
 
