@@ -1,6 +1,11 @@
 
 **Almost everything in the configuration can be changed, accompanied by a wizard.<br/>All you have to do is run `moodle-dl -c` in the same folder as the configuration file.**
 
+- To change the mail settings use `moodle-dl -cm`
+- To change the telegram settings use `moodle-dl -ct`
+- To generate a new token use `moodle-dl -nt`
+- To initiate the configuration use `moodle-dl -i`
+
 A complete `config.json` can look like this:
 
 ```
