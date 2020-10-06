@@ -9,6 +9,21 @@ A complete `config.json` can look like this:
     "privatetoken": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
     "moodle_domain": "moodle.ruhr-uni-bochum.de",
     "moodle_path": "/m/",
+    "telegram": {
+        "token": "127123404:AAGc0KoobPAABBCgUgrUY5KiRMkUbn4vdE",
+        "chat_id": "910011480",
+        "send_error_msg": true
+    },
+    "sentry_dsn": "https://5255f8d83fabc4abaea979dea0294030@sentry.io/135128",
+    "mail": {
+        "sender": "yourmail@provider.de",
+        "server_host": "smtp.provider.de",
+        "server_port": "587",
+        "username": "yourmail@provider.de",
+        "password": "verysecurepassword",
+        "target": "yourmail@provider.de",
+        "send_error_msg": false
+    },
     "download_course_ids": [
         25685,
         27288,
