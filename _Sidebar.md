@@ -22,3 +22,5 @@
 [Development Environment](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Development-environment)
 
 [Run with Docker](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Run-with-Docker)
+
+[Installing ffmpeg](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Installing-ffmpeg)
