@@ -15,3 +15,4 @@ Please do not set any of the following options (unless you know what you are doi
 - `outtmpl`
 - `nocheckcertificate`
 
+`cookies_path` is overwritten if the 'Cookies.txt' exists
