@@ -14,5 +14,5 @@ school.moodledemo.net	FALSE	/	FALSE	2147483647	MoodleSession	2fe47f655acfb2fafcd
 .youtube.com	TRUE	/	TRUE	1618742306	VISITOR_INFO1_LIVE	rSGqcM_O-uQ
 
 ```
-You can create it for example with this tool: https://github.com/dandv/convert-chrome-cookies-to-netscape-format
-
+If you do not know how to create such a file, have a look here:
+https://github.com/ytdl-org/youtube-dl/blob/master/README.md#how-do-i-pass-cookies-to-youtube-dl
