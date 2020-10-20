@@ -1,0 +1,16 @@
+If you need a cookie to download various Moodle internal links, you can have one generated automatically. All you need to do is set `download_also_with_cookie` to `true` in the `config.json`.
+If this is enabled, a `Cookies.txt` file will be created which always contains a valid Moodle cookie for you.
+
+If you would like to set a cookie for other sites you can extend this `Cookies.txt` or create your own.
+
+The `Cookies.txt' file has the following scheme, it is very sensitive to wrong spaces:
+```
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file!  Do not edit.
+
+school.moodledemo.net	FALSE	/	FALSE	2147483647	MoodleSession	2fe47f655acfb2fafcdbc790250cf631
+
+```
+You can create it for example with this tool: https://github.com/dandv/convert-chrome-cookies-to-netscape-format
+
