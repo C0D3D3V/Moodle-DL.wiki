@@ -3,7 +3,7 @@ If this is enabled, a `Cookies.txt` file will be created which always contains a
 
 If you would like to set a cookie for other sites you can extend this `Cookies.txt` or create your own.
 
-The `Cookies.txt' file has the following scheme, it is very sensitive to wrong spaces:
+The `Cookies.txt` file has the following scheme, it is very sensitive to wrong spaces:
 ```
 # Netscape HTTP Cookie File
 # http://curl.haxx.se/rfc/cookie_spec.html
