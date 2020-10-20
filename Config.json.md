@@ -80,6 +80,9 @@ A complete `config.json` can look like this:
          "twitch.tv"
     ],
     "download_databases": true,
-    "restricted_filenames": false
+    "restricted_filenames": false,
+    "youtube_dl_options": {
+        "noplaylist": true
+    }
 }
 ```
