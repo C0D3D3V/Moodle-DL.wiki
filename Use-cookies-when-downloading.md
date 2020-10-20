@@ -10,6 +10,8 @@ The `Cookies.txt` file has the following scheme, it is very sensitive to wrong s
 # This is a generated file!  Do not edit.
 
 school.moodledemo.net	FALSE	/	FALSE	2147483647	MoodleSession	2fe47f655acfb2fafcdbc790250cf631
+.youtube.com	TRUE	/	FALSE	1608374433	PREF	f1=50000000&f6=8&hl=en
+.youtube.com	TRUE	/	TRUE	1618742306	VISITOR_INFO1_LIVE	rSGqcM_O-uQ
 
 ```
 You can create it for example with this tool: https://github.com/dandv/convert-chrome-cookies-to-netscape-format
