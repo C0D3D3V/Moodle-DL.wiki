@@ -14,4 +14,5 @@ Please do not set any of the following options (unless you know what you are doi
 - `progress_hooks`
 - `outtmpl`
 - `nocheckcertificate`
+- `cookiefile`
 
