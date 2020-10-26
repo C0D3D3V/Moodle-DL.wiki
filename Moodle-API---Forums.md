@@ -37,8 +37,15 @@ An example module which returns `core_course_get_contents`:
 The module indicates where the forum is located in the course, nothing more can be derived from it. 
 
 ## Load a list of all forums
+### mod_forum_get_forums_by_courses
+
+> [Parameter](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L41)  
+> [Funktion](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L59)   
+> [Returns](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L123)   
 
 With the help of `mod_forum_get_forums_by_courses` all forum-id's of all courses can be loaded. It exists since Version 2.5. The function takes the following [arguments](https://github.com/moodle/moodle/blob/77d1c415025f99f1c36dae67aac7af11b8a34b50/mod/forum/externallib.php#L41):
+
+
 
 * `courseids` is an array of the course-ids from which the forums are to be loaded. 
 
@@ -92,6 +99,18 @@ Important attributes:
 * `name` is the name of the forum
 
 ## Load a list of all discussions of a forum
+### mod_forum_get_forum_discussions_paginated
+
+> [Parameter](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L514)  
+> [Funktion](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L540)   
+> [Returns](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L712)   
+
+### mod_forum_get_forum_discussions (since 3.7)
+
+> [Parameter](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L764)  
+> [Funktion](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L790)   
+> [Returns](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L998)   
+
 
 To get a list of discussions in the forum there are two functions. `mod_forum_get_forum_discussions_paginated` is used from version 2.8 to 3.7 and is the deprecated version of `mod_forum_get_forum_discussions`. Both functions work identically. The function takes the following [arguments](https://github.com/moodle/moodle/blob/77d1c415025f99f1c36dae67aac7af11b8a34b50/mod/forum/externallib.php#L760):
 
@@ -109,6 +128,21 @@ For the old function only:
 * `sortdirection` is an entry from `ASC or DESC`
 
 ## Download discussion posts 
+
+### mod_forum_get_forum_discussion_posts
+
+> [Parameter](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L276)  
+> [Funktion](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L298)   
+> [Returns](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L457)   
+
+### mod_forum_get_discussion_posts (since 3.7)
+
+> [Parameter](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L247)  
+> [Funktion](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L175)   
+> [Returns](https://github.com/moodle/moodle/blob/149fdcf075fdf816b9e83f59e02a5ef20fa998fe/mod/forum/externallib.php#L260)   
+> [Result Structure](https://github.com/moodle/moodle/blob/a411b499b98afc9901c24a9466c7e322946a04aa/mod/forum/classes/local/exporters/post.php#L92)
+
+
 
 To finally download all entries of a discussion, the function `mod_forum_get_forum_discussion_posts` is required. This function exists since version 2.7 but will be deprecated in 4.1. The function takes the following [arguments](https://github.com/moodle/moodle/blob/77d1c415025f99f1c36dae67aac7af11b8a34b50/mod/forum/externallib.php#L272):
 
