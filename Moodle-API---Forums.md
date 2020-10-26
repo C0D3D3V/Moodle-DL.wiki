@@ -1,3 +1,15 @@
+To download databases the following functions are of interest:
+
+| Area | Name | Introduced in | Description |
+| --- | --- | --- | --- |
+| mod_forum |	mod_forum_get_forums_by_courses |	2.5 (2013051400)|	Returns a list of forum instances in a provided set of courses, if no courses are provided then all the forum instances the user has access to will be returned. |
+| mod_forum |	mod_forum_get_forum_discussions_paginated |	2.8 (2014111000) |	Returns a list of forum discussions optionally sorted and paginated. |
+| mod_forum |	mod_forum_get_forum_discussions |	3.7 (2019052000) |	Returns a list of forum discussions optionally sorted and paginated. |
+| mod_forum |	mod_forum_get_forum_discussion_posts |	2.7 (2014051200) |	Returns a list of forum posts for a discussion. |
+| mod_forum |	mod_forum_get_discussion_posts |	3.7 (2019052000) |	Returns a list of forum posts for a discussion. |
+
+
+
 ## Forums are part of the course content. 
 
 An example module which returns `core_course_get_contents`:
