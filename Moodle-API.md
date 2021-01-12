@@ -9,4 +9,5 @@ This page will cover the parts of the Moolde API which are important for the dev
 * [Assignments](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Assignments)
 * [Forums](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API---Forums)
 * [Databases](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Databases)
+* [Search Courses](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Search-Courses)
 * [Session Cookie](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Session-Cookie)
