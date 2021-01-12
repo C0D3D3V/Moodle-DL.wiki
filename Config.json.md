@@ -34,6 +34,9 @@ A complete `config.json` can look like this:
         27288,
         23569
     ],
+    "download_public_course_ids": [
+        123,
+    ],
     "options_of_courses": {
         "27288": {
             "original_name": "Netzsicherheit 2 (141243-SoSe20)",
