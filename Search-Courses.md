@@ -9,5 +9,5 @@ To search for courses the function `core_course_get_courses_by_field` is used.
 > [Funktion](https://github.com/moodle/moodle/blob/a04309d40ed938112310691f382bcc17beff7ccc/course/externallib.php#L3113)   
 > [Returns](https://github.com/moodle/moodle/blob/a04309d40ed938112310691f382bcc17beff7ccc/course/externallib.php#L3242)  
 
-A return look like the return of [core_course_get_contents](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Course-contents), with the difference that the data is stored in the array `courses`.
+A return look like the return of [core_course_get_contents](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Course-contents), with some differences. Look [here](https://github.com/moodle/moodle/blob/a04309d40ed938112310691f382bcc17beff7ccc/course/externallib.php#L2607) for the exact return. 
 
