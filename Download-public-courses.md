@@ -12,5 +12,5 @@ As in [the wiki entry for config.json](https://github.com/C0D3D3V/Moodle-Downloa
 In this example, the public course with ID `123` is added to your download list.
 
 To find out the ID of the course you want to download, you can simply go to the course's web page. In your browser, the URL of the course is now displayed in the URL bar.  For example, the URL could look like this:
-`https://moodle.best-uni.de/m/course/view.php?id=33773`. You can now easily read the ID of the course at the end of the URL.
+`https://moodle.best-uni.de/m/course/view.php?id=123`. You can now easily read the ID of the course at the end of the URL.
 
