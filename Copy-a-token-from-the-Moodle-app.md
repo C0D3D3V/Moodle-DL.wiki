@@ -1,6 +1,7 @@
 If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (for Andorid or IOS) works, but none of the automatic and manual methods work to get a token, there is only one way to get a token directly from the Moodle app!
 
 * First you need to have Google Chrome or [Chromium](https://chromium.woolyss.com/download/de/) installed.
+* Because chromium [uses a strict same-origin policy since some versions](https://stackoverflow.com/a/3177718), it must be disabled. To disable this run the following command to start Chromium: `chromium-browser --disable-web-security --user-data-dir="[some directory here]"`. Where `chromium-browser` can be replaced with `google-chrome` if this is used instead. And `[some directory here]` with a path to a folder e.g. `./chrome_is`.
 * Open your Chrome browser and visit https://mobileapp.moodledemo.net/
 * Login to your moodle account like you did on your phone
 * [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+I]
