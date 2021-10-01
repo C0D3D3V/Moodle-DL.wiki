@@ -7,6 +7,7 @@
 * [Additionaly Youtube-dl Settings](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Additionaly-Youtube-dl-Settings)
 * [Use cookies when downloading](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Use-cookies-when-downloading)
 * [Download public courses](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Download-public-courses)
+* [Set user id and Moodle version number manually](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Set-user-id-and-Moodle-version-number-manually)
 
 
 
