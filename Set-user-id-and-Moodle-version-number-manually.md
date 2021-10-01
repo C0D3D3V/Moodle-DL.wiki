@@ -3,7 +3,7 @@ If for some reason as in Issue [#105](https://github.com/C0D3D3V/Moodle-Download
 An entry in `config.json` may look like the following:
 ```
     "userid": 49408,
-    "version": 2021051701
+    "version": 2021051701,
 ```
 
 **Find the user id:**
