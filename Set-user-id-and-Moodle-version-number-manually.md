@@ -1,4 +1,4 @@
-If for some reason as in Issue #105 the call to `core_webservice_get_site_info` fails, the user id and version of Moodle can be manually entered into the configuration.
+If for some reason as in Issue [#105](https://github.com/C0D3D3V/Moodle-Downloader-2/issues/105) the call to `core_webservice_get_site_info` fails, the user id and version of Moodle can be manually entered into the configuration.
 
 An entry in `config.json` may look like the following:
 ```
