@@ -14,6 +14,8 @@ A complete `config.json` can look like this:
     "privatetoken": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
     "moodle_domain": "moodle.ruhr-uni-bochum.de",
     "moodle_path": "/m/",
+    "userid": 49408,
+    "version": 2021051701,
     "telegram": {
         "token": "127123404:AAGc0KoobPAABBCgUgrUY5KiRMkUbn4vdE",
         "chat_id": "910011480",
