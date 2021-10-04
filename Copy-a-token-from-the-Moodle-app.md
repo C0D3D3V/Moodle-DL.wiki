@@ -7,6 +7,7 @@ Moodle Desktop has been discontinued, but you can still download it from here: [
    - On Linux: Open a terminal in the folder where the app is located and run `./linux-x64.AppImage --debug`
    - On Windows: Install the app and then [open a comand line prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) and open the app in debug mode by running: `"%LOCALAPPDATA%\Programs\moodledesktop\Moodle Desktop.exe" --debug` (Alternatively you can specify the `--debug` parameter during installation :D This will open the app in debug mode right after installation)
 * [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+I] 
+* Go to the Network tab, as shown in the screenshot
 * Login to your moodle account like you did on your phone
 * Wait till the website is loaded and then scroll down the list of requests till you see requests starting with "`server.php?`" link in this image: 
 
