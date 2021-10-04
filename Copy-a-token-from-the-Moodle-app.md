@@ -1,6 +1,6 @@
 If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (for Andorid or IOS) works, but none of the automatic and manual methods work to get a token, there is only one way to get a token directly from the Moodle app!
 
-* First you need to install the [moodle desktop app](https://download.moodle.org/desktop/)
+* First you need to install the [moodle desktop app](https://download.moodle.org/desktop/).
 Moodle Desktop has been discontinued, but you can still download it from here: [For Linux](https://download.moodle.org/desktop/linux/moodledesktop-linux-64-v380.tar.gz) and [for Windows](https://download.moodle.org/desktop/windows/moodledesktop-windows-v380.zip)
 * Unpack the app from the downloaded archive (on Linux you can run e.g. `tar -xvzf moodledesktop-linux-64-v380.tar.gz`; on windows you can use e.g. 7Zip.)
 * Now start the Moodle Desktop app in debug mode:
