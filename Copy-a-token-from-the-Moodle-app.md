@@ -1,11 +1,13 @@
 If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (for Andorid or IOS) works, but none of the automatic and manual methods work to get a token, there is only one way to get a token directly from the Moodle app!
 
-* First you need to have Google Chrome or [Chromium](https://chromium.woolyss.com/download/de/) installed.
-* Because chromium [uses a strict same-origin policy since some versions](https://stackoverflow.com/a/3177718), it must be disabled. To disable this run the following command to start Chromium: `chromium-browser --disable-web-security --user-data-dir="[some directory here]"`. Where `chromium-browser` can be replaced with `google-chrome` if this is used instead. And `[some directory here]` with a path to a folder e.g. `./chrome_is`.
-* Open your Chrome browser as described above and visit https://integration.apps.moodledemo.net/
+* First you need to install the [moodle desktop app](https://download.moodle.org/desktop/)
+Moodle Desktop has been discontinued, but you can still download it from here: [For Linux](https://download.moodle.org/desktop/linux/moodledesktop-linux-64-v380.tar.gz) and [for Windows](https://download.moodle.org/desktop/windows/moodledesktop-windows-v380.zip)
+* Unpack the app from the downloaded archive (on Linux you can run e.g. `tar -xvzf moodledesktop-linux-64-v380.tar.gz`; on windows you can use e.g. 7Zip.)
+* Now start the Moodle Desktop app in debug mode:
+   - On Linux: open a terminal in the folder where the app is located and run `./linux-x64.AppImage --debug`
+   - On Windows: Can you install the app and then open a comand line prompt and open the app in debug mode by running: `"%LOCALAPPDATA%\Programs\moodledesktop\Moodle Desktop.exe" --debug` (Alternatively you can specify the `--debug` parameter during installation :D This will open the app in debug mode right after installation)
+* [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+I] 
 * Login to your moodle account like you did on your phone
-* [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+I]
-* Go into the Network tab and reload the page with [Ctr+R]
 * Wait till the website is loaded and then scroll down the list of requests till you see requests starting with "`server.php?`" link in this image: 
 
 ![Screenshot_20200618_112144](https://user-images.githubusercontent.com/14315968/85003145-1ff9f480-b156-11ea-8362-f5ca6c29b63f.png)
