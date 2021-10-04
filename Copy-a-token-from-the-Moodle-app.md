@@ -4,8 +4,8 @@ If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (fo
 Moodle Desktop has been discontinued, but you can still download it from here: [For Linux](https://download.moodle.org/desktop/linux/moodledesktop-linux-64-v380.tar.gz) and [for Windows](https://download.moodle.org/desktop/windows/moodledesktop-windows-v380.zip)
 * Unpack the app from the downloaded archive (on Linux you can run e.g. `tar -xvzf moodledesktop-linux-64-v380.tar.gz`; on windows you can use e.g. 7Zip.)
 * Now start the Moodle Desktop app in debug mode:
-   - On Linux: open a terminal in the folder where the app is located and run `./linux-x64.AppImage --debug`
-   - On Windows: Can you install the app and then open a comand line prompt and open the app in debug mode by running: `"%LOCALAPPDATA%\Programs\moodledesktop\Moodle Desktop.exe" --debug` (Alternatively you can specify the `--debug` parameter during installation :D This will open the app in debug mode right after installation)
+   - On Linux: Open a terminal in the folder where the app is located and run `./linux-x64.AppImage --debug`
+   - On Windows: Install the app and then [open a comand line prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) and open the app in debug mode by running: `"%LOCALAPPDATA%\Programs\moodledesktop\Moodle Desktop.exe" --debug` (Alternatively you can specify the `--debug` parameter during installation :D This will open the app in debug mode right after installation)
 * [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+I] 
 * Login to your moodle account like you did on your phone
 * Wait till the website is loaded and then scroll down the list of requests till you see requests starting with "`server.php?`" link in this image: 
