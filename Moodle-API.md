@@ -11,3 +11,4 @@ This page will cover the parts of the Moolde API which are important for the dev
 * [Databases](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Databases)
 * [Search Courses](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Search-Courses)
 * [Session Cookie](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Session-Cookie)
+* [Get private token without https](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Get-private-token-without-https)
