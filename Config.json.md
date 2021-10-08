@@ -13,6 +13,7 @@ A complete `config.json` can look like this:
     "token": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
     "privatetoken": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
     "moodle_domain": "moodle.ruhr-uni-bochum.de",
+    "use_http": false,
     "moodle_path": "/m/",
     "userid": 49408,
     "version": 2021051701,
