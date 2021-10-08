@@ -88,6 +88,10 @@ A complete `config.json` can look like this:
     "restricted_filenames": false,
     "youtube_dl_options": {
         "noplaylist": true
-    }
+    },
+    "exclude_file_extensions": [
+        "png",
+        "mkv"
+    ]
 }
 ```
