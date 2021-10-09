@@ -13,3 +13,5 @@ A configuration entry can look like this:
 ```
 
 Thus, multiple passwords can be defined for one domain. This is useful if different moodle courses use different passwords. However, a single password also works.
+
+Of course all other [youtube-dl settings](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Additionaly-Youtube-dl-Settings) can still be used, it is important to note that if a password is set in `config.json` the `videopassword` parameter of youtube-dl will be overwritten for the corresponding domain. 
