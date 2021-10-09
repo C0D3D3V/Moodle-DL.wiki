@@ -93,6 +93,13 @@ A complete `config.json` can look like this:
     "exclude_file_extensions": [
         "png",
         "mkv"
-    ]
+    ],
+    "videopasswords": {
+        "ruhr-uni-bochum.sciebo.de": [
+            "test",
+            "password"
+        ],
+        "secret.service.fbi": "12345"
+    }
 }
 ```
