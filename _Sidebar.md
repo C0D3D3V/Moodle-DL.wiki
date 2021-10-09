@@ -9,6 +9,7 @@
 * [Download public courses](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Download-public-courses)
 * [Set user id and Moodle version number manually](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Set-user-id-and-Moodle-version-number-manually)
 * [Exclude file extensions](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Exclude-file-extensions)
+* [Download password protected external links](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Download-password-protected-external-links)
 
 
 
