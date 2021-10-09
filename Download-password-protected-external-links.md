@@ -1,5 +1,5 @@
 If a link points to a password-protected external page, this can also be downloaded with youtube-dl. The prerequisite is that a youtube-dl extractor exists for this. 
-This is the case for owncloud, nextcloud and Zoom. 
+This is the case for owncloud, nextcloud and Zoom (and more). 
 A configuration entry can look like this:
 
 ```
