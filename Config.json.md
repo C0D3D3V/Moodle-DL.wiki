@@ -100,6 +100,10 @@ A complete `config.json` can look like this:
             "password"
         ],
         "secret.service.fbi": "12345"
+    },
+    "external_file_downloaders" : {
+        "bbb.rub.de" : "bbb-dl --add-webcam %U",
+        "bbb-cluster.di.unito.it": "curl -L -O %U"
     }
 }
 ```
