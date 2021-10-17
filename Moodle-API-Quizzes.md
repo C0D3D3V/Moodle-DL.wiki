@@ -55,7 +55,7 @@ With the help of `mod_quiz_get_quizzes_by_courses` all quizzes-id's of all cours
 
 
 
-* `courseids` is an array of the course-ids from which the forums are to be loaded. 
+* `courseids` is an array of the course-ids from which the quizzes are to be loaded. 
 
 `mod_quiz_get_quizzes_by_courses` returns a list of quizzes:
 
