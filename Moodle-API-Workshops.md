@@ -155,6 +155,14 @@ Now we need `mod_workshop_get_submission` to get the submission of the assignmen
 > [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1192)   
 
  
+Now to get the assigned grade we need `mod_workshop_get_grades`.
+
+
+### mod_workshop_get_grades
+
+> [Parameter](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1572)  
+> [Funktion](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1590)   
+> [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1644)   
 
 
 
