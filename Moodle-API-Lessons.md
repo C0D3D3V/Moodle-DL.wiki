@@ -1,4 +1,4 @@
-To download quizzes the following functions are of interest:
+To download lessons the following functions are of interest:
 
 | Area | Name | Introduced in | Description |
 | --- | --- | --- | --- |
