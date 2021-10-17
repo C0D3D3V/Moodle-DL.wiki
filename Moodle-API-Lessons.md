@@ -134,12 +134,16 @@ To get the data of all pages in a lesson there are two functions. `mod_lesson_ge
 > [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/lesson/classes/external.php#L1368)   
 
 Important `returncontents` needs to be `1`, to get the whole html content.
+Interestingly, this function often still returns the page data even though `mod_lesson_get_pages` already disallows access to the lesson.
+
 
 ### mod_lesson_get_user_attempt
 
 > [Parameter](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/lesson/classes/external.php#L1780)  
 > [Funktion](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/lesson/classes/external.php#L1800)   
 > [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/lesson/classes/external.php#L1843)   
+
+Interestingly, this function often still returns the page data even though `mod_lesson_get_page_data` already disallows access to the lesson. So this would be the best option to download the lessons, because it takes the longest time to provide the data and provides all the data at once, but [the data must be prepared nicely](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/lesson/report.php#L278-L366).
 
 
 To finally download all pages as a single html file you need to merge all pages into one HTML file and add a stylesheed (https://your.moodle/theme/styles.php/boost/-1/all)
