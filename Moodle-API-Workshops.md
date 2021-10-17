@@ -154,6 +154,7 @@ Now we need `mod_workshop_get_submission` to get the submission of the assignmen
 > [Funktion](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1158)   
 > [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1192)   
 
+`mod_workshop_get_assessment` returns the same as `mod_workshop_get_reviewer_assessments` so we do not need it.
  
 Now to get the assigned grade we need `mod_workshop_get_grades`.
 
