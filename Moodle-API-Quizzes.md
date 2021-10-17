@@ -149,7 +149,7 @@ To get a list of all questions in the attempt there are two functions. `mod_quiz
 > [Returns](https://github.com/moodle/moodle/blob/e746dc75af1f537e56b366b6368ae3f33482687f/mod/quiz/classes/external.php#L1490)   
 
 
-To finally download all quizzes you need to merge all questions into one HTML file and add a stylsheed (https://your.moodle/theme/styles.php/boost/-1/all)
+To finally download all quizzes you need to merge all questions into one HTML file and add a stylesheed (https://your.moodle/theme/styles.php/boost/-1/all)
 
 
 
