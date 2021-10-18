@@ -6,7 +6,6 @@ To download workshops the following functions are of interest:
 | mod_workshop |	mod_workshop_get_submissions |	3.4 (2017111300) |	Retrieves all the workshop submissions or the one done by the given user (except example submissions). |
 | mod_workshop |	mod_workshop_get_reviewer_assessments |	3.4 (2017111300) |	Retrieves all the assessments reviewed by the given user. |
 | mod_workshop |	mod_workshop_get_submission |	3.4 (2017111300) |	Retrieves the given submission. |
-| mod_workshop |	mod_workshop_get_assessment |	3.4 (2017111300) |	Retrieves the given assessment. |
 | mod_workshop |	mod_workshop_get_grades |	3.4 (2017111300) |	Returns the assessment and submission grade for the given user. |
 
 
@@ -140,21 +139,13 @@ In the third phase of a workshop, each participant is assigned the submissions o
 > [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1427)   
  
 
-Now we need `mod_workshop_get_submission` to get the submission of the assignment and `mod_workshop_get_assessment` to get the own assessment of the assigned submission.
+Now we need `mod_workshop_get_submission` to get the submission of the assignment.
 
 ### mod_workshop_get_submission
 
 > [Parameter](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L926)  
 > [Funktion](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1088)   
 > [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1124)   
-
-### mod_workshop_get_assessment
-
-> [Parameter](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1141)  
-> [Funktion](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1158)   
-> [Returns](https://github.com/moodle/moodle/blob/511a87f5fc357f18a4c53911f6e6c7f7b526246e/mod/workshop/classes/external.php#L1192)   
-
-`mod_workshop_get_assessment` returns the same as `mod_workshop_get_reviewer_assessments` so we do not need it.
  
 Now to get the assigned grade we need `mod_workshop_get_grades`.
 
