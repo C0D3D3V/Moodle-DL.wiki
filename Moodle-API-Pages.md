@@ -78,6 +78,8 @@ An example module which returns `core_course_get_contents`:
 }
 ```
 
+As you can see in `contents` is also the `index.html` linked, this corresponds to the same HTML as `mod_page_get_pages_by_courses` returns.  But `core_course_get_contents` exists since version 2.2 and therefore much earlier. We should best fall back on this index html if the version is < than 3.3.
+
 The module indicates where the page is located in the course, nothing more can be derived from it. 
 
 ## Load a list of all pages
