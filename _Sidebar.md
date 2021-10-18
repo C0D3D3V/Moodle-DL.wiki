@@ -29,6 +29,7 @@
 * [Quizzes](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API-Quizzes)
 * [Lessons](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API-Lessons)
 * [Workshops](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API-Workshops)
+* [Pages](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API-Pages)
 * [Search Courses](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Search-Courses)
 * [Session Cookie](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Session-Cookie)
 * [Get private token without https](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Get-private-token-without-https)
