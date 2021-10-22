@@ -1,5 +1,7 @@
 Here is explained how you can download courses that you can view but in which you are not enrolled in.
 
+The following process is automated by running `moodle-dl --add-all-visible-courses`. This will add all public courses to your configuration file.
+
 You have to edit your `config.json` manually, therefore open the file in an editor.
 As in [the wiki entry for config.json](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Config.json), now add the following section:
 
