@@ -11,3 +11,4 @@
 * [Exclude file extensions](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Exclude-file-extensions)
 * [Download password protected external links](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Download-password-protected-external-links)
 * [Use of external programs to download external links](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Use-of-external-programs-to-download-external-links)
+* [Start Moodle dl periodically or via Telegram](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Start-Moodle-dl-periodically-or-via-Telegram)
