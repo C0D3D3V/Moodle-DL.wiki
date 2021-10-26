@@ -2,7 +2,7 @@ To start moodle-dl **periodically**, you can create a cron-job on Linux, which s
 - run `crontab -e`
 - and type: `*/15 * * * cd /home/path/to/download/moodle && moodle-dl`
 - And press [ESC], then "`:x`" and then [Enter].
-- Make sure the cronie service is running.
+- Make sure the `cronie` service is running.
 
 
 
