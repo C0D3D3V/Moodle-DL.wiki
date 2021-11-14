@@ -3,7 +3,7 @@
 1. run `crontab -e`
 2. Add `*/15 * * * * cd "/absolute/path/to/moodle/folder" && moodle-dl`
    
-   On MacOs you have to use the absolute path to `moodle-dl`. You can get the absolute path to `moodle-dl` by running `which moodle-dl` (normaly ` /Users/your_user/Library/Python/3.8/bin/moodle-dl`)
+   On MacOs you have to use the absolute path to `moodle-dl`. You can get the absolute path to `moodle-dl` by running `which moodle-dl` (normaly the path is ` /Users/your_user/Library/Python/3.8/bin/moodle-dl`)
 
 3. Save and you're done! (to save in vim press [ESC], then "`:x`" and then [Enter])
 - Make sure the `cronie` service is running.
