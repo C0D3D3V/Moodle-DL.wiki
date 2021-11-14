@@ -1,12 +1,16 @@
-To start moodle-dl **periodically**, you can create a cron-job on Linux, which starts moodle-dl every 15 min:
-- run `crontab -e`
-- and type: `*/15 * * * cd /home/path/to/download/moodle && moodle-dl`
-- And press [ESC], then "`:x`" and then [Enter].
+### To start moodle-dl **periodically**, you can create a cron-job on your Unix-System, which starts `moodle-dl` every 15 min:
+
+1. run `crontab -e`
+2. Add `*/15 * * * * cd "/absolute/path/to/moodle/folder" && moodle-dl`
+   
+   On MacOs you have to use the absolute path to `moodle-dl`. You can get the absolute path to `moodle-dl` by running `which moodle-dl` (normaly ` /Users/your_user/Library/Python/3.8/bin/moodle-dl`)
+
+3. Save and you're done! (to save in vim press [ESC], then "`:x`" and then [Enter])
 - Make sure the `cronie` service is running.
 
 
 
-To start moodle-dl via **telegram** you can run the following script 24/7 on your server:
+### To start moodle-dl via **telegram** you can run the following script 24/7 on your server:
 https://gist.github.com/C0D3D3V/26e02b8312f1fcac5aedf4efb086724b
 
 To start the `moodle-dl` send `/start` to your bot.  You just have to be careful that your bot is not public :D otherwise everyone can start your `moodle-dl`.
