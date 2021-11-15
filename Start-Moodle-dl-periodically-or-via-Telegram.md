@@ -1,7 +1,7 @@
 ### To start moodle-dl **periodically**, you can create a cron-job on your Unix-System, which starts `moodle-dl` every 15 min:
 
 1. run `crontab -e`
-2. Add `*/15 * * * * cd "/absolute/path/to/moodle/folder" && moodle-dl`
+2. Add `*/15 * * * * cd "/absolute/path/to/moodle/folder" && moodle-dl 2>&1`
    
    On MacOs you have to use the absolute path to `moodle-dl` see [#122](https://github.com/C0D3D3V/Moodle-Downloader-2/issues/122). You can get the absolute path to `moodle-dl` by running `which moodle-dl` (normaly the path is ` /Users/your_user/Library/Python/3.8/bin/moodle-dl`)
 
