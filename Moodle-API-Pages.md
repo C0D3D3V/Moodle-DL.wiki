@@ -138,10 +138,10 @@ With the help of `mod_page_get_pages_by_courses` all pages of all courses can be
 
 Important attributes: 
 
-* `course` is the id of the course the quiz belongs to.
-* `id` is the id of the lesson
+* `course` is the id of the course the page belongs to.
+* `id` is the id of the page
 * `coursemodule` is the module id that was returned by `core_course_get_contents`
-* `name` is the name of the lesson
+* `name` is the name of the page
 * `content` is the page
 
  
