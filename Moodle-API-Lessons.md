@@ -106,7 +106,7 @@ With the help of `mod_lesson_get_lessons_by_courses` all lessons-id's of all cou
 
 Important attributes: 
 
-* `course` is the id of the course the quiz belongs to.
+* `course` is the id of the course the lesson belongs to.
 * `id` is the id of the lesson
 * `coursemodule` is the module id that was returned by `core_course_get_contents`
 * `name` is the name of the lesson
