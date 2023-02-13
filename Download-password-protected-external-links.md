@@ -3,7 +3,7 @@ This is the case for owncloud, nextcloud and Zoom (and more).
 A configuration entry can look like this:
 
 ```
-    "videopasswords": {
+    "video_passwords": {
         "ruhr-uni-bochum.sciebo.de": [
             "test",
             "password"
