@@ -1,0 +1,1 @@
+You can find the basic LTI mod implementation I started for moodle-dl here: https://gist.github.com/C0D3D3V/b2dfaca263d8645e11041d153a5994f8
