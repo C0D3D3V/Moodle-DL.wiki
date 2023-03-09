@@ -14,6 +14,7 @@ This page will cover the parts of the Moolde API which are important for the dev
 * [Lessons](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API-Lessons)
 * [Workshops](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API-Workshops)
 * [Pages](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Moodle-API-Pages)
+* [LTI](https://github.com/C0D3D3V/Moodle-DL/wiki/LTI)
 * [Search Courses](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Search-Courses)
 * [Session Cookie](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Session-Cookie)
 * [Get private token without https](https://github.com/C0D3D3V/Moodle-Downloader-2/wiki/Get-private-token-without-https)
