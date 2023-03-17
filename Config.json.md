@@ -17,6 +17,10 @@ A complete `config.json` can look like this:
     "moodle_path": "/m/",
     "download_path": "C:\PATH\TO\DOWNLOAD\LOCATION",
     "misc_files_path": "C:\PATH\TO\FILES_LIKE_moodle_state.db_and_Cookies.txt",
+    "write_url_link": false,
+    "write_webloc_link": false,
+    "write_desktop_link": false,
+    "write_link": true,
     "userid": 49408,
     "version": 2021051701,
     "telegram": {
