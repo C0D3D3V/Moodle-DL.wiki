@@ -15,6 +15,8 @@ A complete `config.json` can look like this:
     "moodle_domain": "moodle.ruhr-uni-bochum.de",
     "use_http": false,
     "moodle_path": "/m/",
+    "download_path": "C:\PATH\TO\DOWNLOAD\LOCATION",
+    "misc_files_path": "C:\PATH\TO\FILES_LIKE_moodle_state.db_and_Cookies.txt",
     "userid": 49408,
     "version": 2021051701,
     "telegram": {
