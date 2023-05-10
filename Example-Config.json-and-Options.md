@@ -1,4 +1,4 @@
-
+# Example Config
 **Almost everything in the configuration can be changed, accompanied by a wizard.<br/>All you have to do is run `moodle-dl -c` in the same folder as the configuration file.**
 
 - To change the mail settings use `moodle-dl -cm`
@@ -114,3 +114,7 @@ A complete `config.json` can look like this:
     }
 }
 ```
+
+# Options documentation
+The following snippet provides the above config file with comments for each option. Please note, that this commented snippet will **not** work, as JSON does not allow comments. If you need an example config to begin with, use the example config in the section above. 
+
