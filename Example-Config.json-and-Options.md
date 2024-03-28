@@ -224,7 +224,7 @@ The following snippet provides the above config file with comments for each opti
         "png",
         "mkv"
     ],
-    "max_file_size": 1000000, # max size in bytes of a internal moodle file, that should be downloaded and notified about. Files that are bigger than that, are ignored. (example is 1mb)
+    "max_file_size": 1000000, # max size in bytes of a internal moodle file, that should be downloaded and notified about. Files that are bigger than that, are ignored. (example is 1mb) This does not affect external files.
     "videopasswords": { # ?
         "ruhr-uni-bochum.sciebo.de": [
             "test",
