@@ -28,6 +28,12 @@ A complete `config.json` can look like this:
         "chat_id": "910011480",
         "send_error_msg": true
     },
+    "discord": {
+        "webhook_urls": [
+            "https://discord.com/api/webhooks/CHANNEL/YOUR_TOKEN",
+            "https://discord.com/api/webhooks/ANOTHER_CHANNEL/ANOTHER_TOKEN"
+        ]
+    },
     "sentry_dsn": "https://5255f8d83fabc4abaea979dea0294030@sentry.io/135128",
     "mail": {
         "sender": "yourmail@provider.de",
@@ -101,6 +107,7 @@ A complete `config.json` can look like this:
         "png",
         "mkv"
     ],
+    "max_file_size": 1000000,
     "videopasswords": {
         "ruhr-uni-bochum.sciebo.de": [
             "test",
@@ -137,6 +144,12 @@ The following snippet provides the above config file with comments for each opti
         "token": "127123404:AAGc0KoobPAABBCgUgrUY5KiRMkUbn4vdE",
         "chat_id": "910011480",
         "send_error_msg": true # can be true or false. Determines whether to send error messages via telegram
+    },
+    "discord": { # Webhook URLs for Discord (you could use other services if they use the same embeds data structure)
+        "webhook_urls": [
+            "https://discord.com/api/webhooks/CHANNEL/YOUR_TOKEN",
+            "https://discord.com/api/webhooks/ANOTHER_CHANNEL/ANOTHER_TOKEN"
+        ]
     },
     "sentry_dsn": "https://5255f8d83fabc4abaea979dea0294030@sentry.io/135128", # ?
     "mail": { # information needed to send emails
@@ -211,6 +224,7 @@ The following snippet provides the above config file with comments for each opti
         "png",
         "mkv"
     ],
+    "max_file_size": 1000000, # max size in bytes of a internal moodle file, that should be downloaded and notified about. Files that are bigger than that, are ignored. (example is 1mb)
     "videopasswords": { # ?
         "ruhr-uni-bochum.sciebo.de": [
             "test",
