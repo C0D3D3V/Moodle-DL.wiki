@@ -138,8 +138,8 @@ The following snippet provides the above config file with comments for each opti
     "write_webloc_link": false, # MacOS Shortcut File
     "write_desktop_link": false, # Unix Shortcut File
     "write_link": true, # Write a shortcut file that matches your OS
-    "userid": 49408, # ?
-    "version": 2021051701, # ?
+    "userid": 49408, # on some moodle instances it is necessery to set the moodle version and user id manually, see https://github.com/C0D3D3V/Moodle-DL/wiki/Set-user-id-and-Moodle-version-number-manually
+    "version": 2021051701, # see userid
     "telegram": { # information needed to connect a telegram bot
         "token": "127123404:AAGc0KoobPAABBCgUgrUY5KiRMkUbn4vdE",
         "chat_id": "910011480",
