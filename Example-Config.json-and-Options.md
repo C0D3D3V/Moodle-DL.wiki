@@ -132,7 +132,7 @@ The following snippet provides the above config file with comments for each opti
     "moodle_domain": "moodle.ruhr-uni-bochum.de", # the domain / url of your moodle server
     "use_http": false, # can be true or false. Specifies whether http or https is used
     "moodle_path": "/m/", # specifies the path / subdirectory of the url. 
-    "download_path": "C:\PATH\TO\DOWNLOAD\LOCATION", # NEW specifies the download path of the files on moodle itself
+    "download_path": "C:\PATH\TO\DOWNLOAD\LOCATION", # specifies the download path of the files on moodle itself
     "misc_files_path": "C:\PATH\TO\FILES_LIKE_moodle_state.db_and_Cookies.txt", # specifies the path for files of the moodle-downloader
     "write_url_link": false, # Windows Shortcut File
     "write_webloc_link": false, # MacOS Shortcut File
