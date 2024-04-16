@@ -104,6 +104,7 @@ A complete `config.json` can look like this:
     "download_quizzes": true,
     "download_workshops": true,
     "download_books": true,
+    "download_calendars": true,
     "restricted_filenames": false,
     "youtube_dl_options": {
         "noplaylist": true
@@ -226,6 +227,7 @@ The following snippet provides the above config file with comments for each opti
     "download_quizzes": true,
     "download_workshops": true,
     "download_books": true,
+    "download_calendars": true,
     "restricted_filenames": false, # ?
     "youtube_dl_options": { # further options for the YouTube downloader. 
         "noplaylist": true # can be true or false. If a link points to a YouTube playlist, this option determines whether to download the whole playlist. 
