@@ -211,7 +211,7 @@ The following snippet provides the above config file with comments for each opti
     "download_descriptions": true, # can be true or false. Determines whether descriptions of moodle sections are being downloaded.
     "download_links_in_descriptions": true, # can be true or false. Determines whether links in the descriptions of moodle sections are being downloaded.
     "download_linked_files": true, # can be true or false. If there is a link to an external file, this option determines whether this file is downloaded.
-    "download_also_with_cookie": true, # ?
+    "download_also_with_cookie": true, # can be true of false. Whether to download files that require a browser cookie from links in descriptions.
     "download_domains_whitelist": [ # if "download_linked_files" is _true_, this options allows for specifying which domains to whitelist 
          "ruhr-uni-bochum.de",
          "sciebo.de",
@@ -228,7 +228,7 @@ The following snippet provides the above config file with comments for each opti
     "download_workshops": true,
     "download_books": true,
     "download_calendars": true,
-    "restricted_filenames": false, # ?
+    "restricted_filenames": false, # can be true or false. Restricts characters in filenames to the ASCII charset. If false, Unicode characters U+29F8 "⧸" (BIG SOLIDUS), U+29F9 "⧹" (BIG REVERSE SOLIDUS), U+2026 "…" (HORIZONTAL ELLIPSIS), U+FF1F "？" (FULLWIDTH QUESTION MARK) and U+FF1A "：" (FULLWIDTH COLON) will be used in place of "/", "\" (or "\\"), "...", "?" and ":" in file paths, and other Unicode within course/module/content titles will not be replaced. 
     "youtube_dl_options": { # further options for the YouTube downloader. 
         "noplaylist": true # can be true or false. If a link points to a YouTube playlist, this option determines whether to download the whole playlist. 
     },
