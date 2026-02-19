@@ -1,7 +1,7 @@
 If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (for Andorid or IOS) works, but none of the automatic and manual methods work to get a token, there is only one way to get a token directly from the Moodle app!
 
-* First you need to install the [moodle desktop app](https://download.moodle.org/desktop/).
-Moodle Desktop has been discontinued, but you can still download it from here: [For Linux](https://download.moodle.org/desktop/linux/moodledesktop-linux-64-v380.tar.gz) and [for Windows](https://download.moodle.org/desktop/windows/moodledesktop-windows-v380.zip)
+* First you need to install the [moodle desktop app](https://web.archive.org/web/20210514204412/https://download.moodle.org/desktop/).
+Moodle Desktop has been discontinued, but you can still download it from here: [for Windows](https://web.archive.org/web/20200406101816if_/https://download.moodle.org/desktop/windows/moodledesktop-windows-v380.zip), and maybe[For Linux, if the WayBack Machine saved any packages, really](https://web.archive.org/web/*/https://download.moodle.org/desktop/linux/*) and 
 * Unpack the app from the downloaded archive (on Linux you can run e.g. `tar -xvzf moodledesktop-linux-64-v380.tar.gz`; on windows you can use e.g. 7Zip.)
 * Now start the Moodle Desktop app in debug mode:
    - On Linux: Open a terminal in the folder where the app is located and run `./linux-x64.AppImage --debug`
@@ -34,6 +34,4 @@ Replace the `moodle_domain` with the domain of your moodle server and the `moodl
 
 Now you are ready to go! You can start the downloader in the folder where you created the config file.
  
-
-
-
+P.S. : Alternatively, there's [very last version of the Moodle desktop client (in `.appx` format)](http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/f0fa7948-fe11-4a07-9236-d1d731fe1b97?P1=1771520795&P2=404&P3=2&P4=nL4zpiTGbSVIpZZkeVbCC34u%2f13S2iaUZuUFstpooKAJsqrm7u464TAJJtYLxkEttJqkxWgJM99xYB0IIVjsbA%3d%3d) saved by the MSFT-Store project.
