@@ -1,11 +1,15 @@
-If you are sure that the [Moodle app](https://moodle.com/de/app/#mobile-app) (for Andorid or IOS) works, but none of the automatic and manual methods work to get a token, there is only one way to get a token directly from the Moodle app!
+If you are sure that the [Moodle app](https://download.moodle.org/mobile) (for Android or IOS) works, but none of the automatic and manual methods work to get a token, there is only one way to get a token directly from the Moodle app!
 
 * First you need to install the [moodle desktop app](https://web.archive.org/web/20210514204412/https://download.moodle.org/desktop/).
-Moodle Desktop has been discontinued, but you can still download it from here: [for Windows](https://web.archive.org/web/20200406101816if_/https://download.moodle.org/desktop/windows/moodledesktop-windows-v380.zip), and maybe [for Linux, if the WayBack Machine saved any packages, really](https://web.archive.org/web/*/https://download.moodle.org/desktop/linux/*) and 
-* Unpack the app from the downloaded archive (on Linux you can run e.g. `tar -xvzf moodledesktop-linux-64-v380.tar.gz`; on windows you can use e.g. 7Zip.)
+Moodle Desktop has been discontinued, but you can still download it :
+  * for Windows :
+    * [traditional executable installer, version 3.8.0](https://web.archive.org/web/20200406101816if_/https://download.moodle.org/desktop/windows/moodledesktop-windows-v380.zip) (courtesy of the WayBack Machine) ;
+    * or [UWP app format (`.appx`), version 3.9.2](http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/f0fa7948-fe11-4a07-9236-d1d731fe1b97?P1=1771520795&P2=404&P3=2&P4=nL4zpiTGbSVIpZZkeVbCC34u%2f13S2iaUZuUFstpooKAJsqrm7u464TAJJtYLxkEttJqkxWgJM99xYB0IIVjsbA%3d%3d) (courtesy of the MSFT-Store project) ;
+  * [for Linux](https://web.archive.org/web/*/https://download.moodle.org/desktop/linux/*), , if the WayBack Machine saved any packages, really;
+* Unpack\Install the app from the downloaded archive (on Linux you can run e.g. `tar -xvzf moodledesktop-linux-64-v380.tar.gz`; on windows you can use e.g. 7Zip. or just open the `.appx` file with windows package installer)
 * Now start the Moodle Desktop app in debug mode:
    - On Linux: Open a terminal in the folder where the app is located and run `./linux-x64.AppImage --debug`
-   - On Windows: Install the app and then [open a comand line prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) and open the app in debug mode by running: `"%LOCALAPPDATA%\Programs\moodledesktop\Moodle Desktop.exe" --debug` (Alternatively you can specify the `--debug` parameter during installation :D This will open the app in debug mode right after installation)
+   - On Windows: Install the app and then [open a comand line prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) and open the app in debug mode by running: `"%LOCALAPPDATA%\Programs\moodledesktop\Moodle Desktop.exe" --debug` (traditional executable installer) or `"%LOCALAPPDATA%\Programs\moodledesktop\Moodle Desktop.exe" --debug` (Alternatively you can specify the `--debug` parameter during installation :D This will open the app in debug mode right after installation)
 * [Open the developer console](https://developers.google.com/web/tools/chrome-devtools/open) by pressing [Control+Shift+I] 
 * Go to the Network tab, as shown in the screenshot
 * Login to your moodle account like you did on your phone
@@ -33,5 +37,5 @@ Replace the `moodle_domain` with the domain of your moodle server and the `moodl
 
 
 Now you are ready to go! You can start the downloader in the folder where you created the config file.
- 
-P.S. : Alternatively, there's [very last version of the Moodle desktop client (in `.appx` format)](http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/f0fa7948-fe11-4a07-9236-d1d731fe1b97?P1=1771520795&P2=404&P3=2&P4=nL4zpiTGbSVIpZZkeVbCC34u%2f13S2iaUZuUFstpooKAJsqrm7u464TAJJtYLxkEttJqkxWgJM99xYB0IIVjsbA%3d%3d) saved by the MSFT-Store project.
+
+P.S. : Mind you, you might finally want to uninstall moodle desktop client due to the fact it's a _discontinued_ electron-based program, therefore it certainly suffers from several (unpatched) vulneralibities of wide-ranging severity.
